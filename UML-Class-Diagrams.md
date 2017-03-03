@@ -4,4 +4,4 @@ Good luck all.
 
 ![](http://imgur.com/3eK5eLj)
 
-![](https://drive.google.com/open?id=0Bzl64GYodBeOSDVGaDdtbTkwSnM)
+<iframe src="https://drive.google.com/file/d/0Bzl64GYodBeOSDVGaDdtbTkwSnM/preview" width="640" height="480"></iframe>
