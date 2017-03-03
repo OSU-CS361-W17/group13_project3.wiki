@@ -1,0 +1,1 @@
+Click this [Link](http://imgur.com/T6bCMpk) to the sequence diagram.
